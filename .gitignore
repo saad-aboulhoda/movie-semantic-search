@@ -1,0 +1,4 @@
+*.csv
+.env
+movie-vector-db
+venv
