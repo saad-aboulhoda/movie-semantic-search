@@ -1,4 +1,4 @@
-# 🎬 Movie Semantic Search
+# Movie Semantic Search
 
 [![CI](https://github.com/saad-aboulhoda/movie-semantic-search/actions/workflows/ci.yml/badge.svg)](https://github.com/saad-aboulhoda/movie-semantic-search/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB)
