@@ -2,3 +2,6 @@
 .env
 movie-vector-db
 venv
+__pycache__/
+*.pyc
+.pytest_cache/
